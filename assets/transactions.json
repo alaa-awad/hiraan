@@ -1,0 +1,428 @@
+{
+  "ar": [
+    {
+      "id": 3,
+      "title": "تجديد جواز السفر – القنصلية السورية في دبي",
+      "category": 1,
+      "documents": [
+        "جواز السفر القديم",
+        "صورة عن جواز السفر",
+        "صورتان شخصيتان (٤×٤ سم)",
+        "صورة عن ورقة الموعد",
+        "الاستمارة الورقية (يمكن تعبئتها باليد)"
+      ],
+      "steps": [
+        "حجز موعد عبر موقع القنصلية",
+        "إنشاء حساب وتسجيل الدخول",
+        "من قائمة معاملاتي: اختيار 'معاملة جديدة'",
+        "اختيار نوع المعاملة: 'حجز دور في السفارة'",
+        "تحديد قنصلية دبي واختيار موعد مناسب",
+        "بعد تأكيد الموعد، تحميل وطباعة ورقة الموعد",
+        "التوجه إلى القنصلية مع كامل الأوراق المطلوبة"
+      ],
+      "note": "يُفضل تعبئة الاستمارة مسبقًا لتسهيل الإجراءات في القنصلية.",
+      "price": [
+        "التجديد العادي: 1105 درهم إماراتي (مدة الإنجاز: حوالي 25 يوم)",
+        "التجديد المستعجل: 2950 درهم إماراتي (مدة الإنجاز: حوالي 4 أيام)"
+      ],
+      "extra": [
+        "الدفع نقدًا فقط (كاش) داخل القنصلية",
+        "إذا لم يكن الرقم الوطني موجودًا على الجواز، يُطلب صورة هوية أو إخراج قيد",
+        "احرص على إحضار المبلغ بشكل دقيق (مثلاً 1105 درهم) لتسهيل المعاملة",
+        "الاستلام يتم من السفارة مباشرة (لم يتم التأكد من وجود توصيل)"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "تسجيل واقعة ولادة – القنصلية السورية في الإمارات",
+      "category": 1,
+      "documents": [
+        "شهادة الميلاد الأصلية بعد تصديقها من وزارة الخارجية الإماراتية + صورتين عنها",
+        "جوازي سفر الوالدين (الأصل) + صورة عنهما (تشمل صفحة الإقامة)",
+        "صورة صك الزواج السوري أو دفتر العائلة أو إخراج قيد عائلي + صورتين",
+        "توقيع الأب أو وكيله القانوني على شهادة الولادة ضمن النموذج المعتمد"
+      ],
+      "steps": [
+        "الحضور الشخصي للأب أو وكيله إلى القنصلية",
+        "إحضار جميع الوثائق المذكورة أعلاه",
+        "تعبئة وتوقيع نموذج شهادة الولادة",
+        "دفع الرسوم حسب الحالة (عادي أو تأخير)"
+      ],
+      "note": "لا تترتب غرامة إذا تم التسجيل خلال 90 يوم من الولادة.",
+      "price": [
+        "بيان الولادة: 95 درهم إماراتي",
+        "تصديق شهادة الميلاد: 95 درهم إماراتي",
+        "غرامة تأخير (3 أشهر - سنة): 185 درهم إماراتي",
+        "غرامة تأخير (أكثر من سنة وقبل إتمام 18 عام): 370 درهم إماراتي"
+      ],
+      "extra": []
+    },
+    {
+      "id": 5,
+      "title": "تسجيل واقعة وفاة – القنصلية السورية في الإمارات",
+      "category": 1,
+      "documents": [
+        "جواز سفر المتوفي (الأصل) + صورتين عنه",
+        "الهوية السورية أو إخراج قيد مدني أو دفتر عائلة أو أي وثيقة مدنية للمتوفي",
+        "شهادة الوفاة المصدقة من وزارة الخارجية الإماراتية + صورتين عنها",
+        "تقرير طبي أو تقرير من الطبيب الشرعي يوضح سبب الوفاة",
+        "نموذج شهادة الوفاة الموقع من المبلّغ والشهود",
+        "في حال نقل الجثمان إلى سوريا: شهادة صحية بخلوه من الأمراض السارية"
+      ],
+      "steps": [
+        "تقديم جميع الوثائق المطلوبة للقنصلية",
+        "توقيع شهادة الوفاة من قبل ذوي المتوفي والشهود",
+        "طلب محضر نقل جثمان إذا لزم الأمر",
+        "دفع الرسوم المطلوبة حسب الحالة"
+      ],
+      "note": "يُعفى المواطنون من الغرامات إذا تم التسجيل خلال المدة القانونية (3 أشهر)",
+      "price": [
+        "تصديق شهادة الوفاة: 95 درهم إماراتي",
+        "بيان الوفاة: 95 درهم إماراتي",
+        "محضر نقل جثمان: مجانًا",
+        "غرامة تأخير بعد 3 أشهر: 185 درهم إماراتي",
+        "غرامة تأخير لأكثر من سنة: 370 درهم إماراتي"
+      ],
+      "extra": []
+    },
+    {
+      "id": 6,
+      "title": "تسجيل واقعة زواج – القنصلية السورية في الإمارات",
+      "category": 1,
+      "documents": [
+        "عقد الزواج الأصلي المصدق من وزارة الخارجية الإماراتية + صورتين",
+        "جوازي سفر الزوجين أو هوياتهما السورية (الأصل) + صورتين ضوئيتين",
+        "صورتان للبطاقات الشخصية أو إخراجات القيد أو البطاقة العائلية لكل من الزوجين"
+      ],
+      "steps": [
+        "حضور الزوج شخصيًا وتقديم كافة الوثائق المطلوبة",
+        "دفع الرسوم المقررة حسب الحالة",
+        "طلب بيان زواج وتصديق عقد الزواج"
+      ],
+      "note": "يُعفى المواطنون من الغرامات إذا تم التسجيل خلال 3 أشهر من تاريخ الزواج.",
+      "price": [
+        "تصديق عقد الزواج: 95 درهم إماراتي",
+        "بيان الزواج: 95 درهم إماراتي",
+        "غرامة تأخير بعد 3 أشهر: 185 درهم إماراتي",
+        "غرامة تأخير بعد سنة: 370 درهم إماراتي"
+      ],
+      "extra": [
+        "استنادًا للمرسوم التشريعي رقم 7، يعفى السوريون من غرامات التأخير لمدة 6 أشهر من تاريخ 14/04/2021",
+        "للزواج من أجنبية: أوراق إضافية مطلوبة تتضمن:",
+        "إخراج قيد خاص بالزواج (للزوج السوري)، ورخصة زواج من شعبة التجنيد",
+        "إخراج قيد أو شهادة ميلاد مترجمة ومصدقة (للزوجة الأجنبية)",
+        "وثيقة تثبت الديانة مترجمة ومصدقة",
+        "تحليل الإيدز مترجم ومصدق (مع إعفاءات معينة)",
+        "صورة مترجمة عن جواز السفر"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "تسجيل واقعة طلاق – القنصلية السورية في الإمارات",
+      "category": 1,
+      "documents": [
+        "جوازات السفر أو البطاقات الشخصية السورية الأصلية مع صورتين ضوئيتين لكل من أصحاب العلاقة",
+        "وثيقة الطلاق الصادرة عن السلطات الإماراتية والمصدقة من وزارة الخارجية الإماراتية + صورتين",
+        "إثبات القيد المدني قبل الزواج (مثل صورة عن عقد الزواج السوري)"
+      ],
+      "steps": [
+        "حضور صاحب العلاقة أو وكيله القانوني بموجب وكالة مصدقة أصولاً",
+        "تقديم كافة الأوراق المطلوبة إلى القنصلية",
+        "دفع الرسوم واستلام الوثائق بعد الإجراء"
+      ],
+      "note": "يُعفى المواطنون من الغرامات إذا تم التسجيل خلال 3 أشهر من تاريخ الطلاق.",
+      "price": [
+        "تصديق وثيقة الطلاق: 95 درهم إماراتي",
+        "بيان الطلاق: 95 درهم إماراتي",
+        "غرامة تأخير بعد 3 أشهر: 95 درهم إماراتي",
+        "غرامة تأخير بعد سنة: 370 درهم إماراتي"
+      ],
+      "extra": []
+    },
+    {
+      "id": 8,
+      "title": "تصديق وكالة – القنصلية السورية في دبي",
+      "category": 1,
+      "documents": [
+        "جواز السفر السوري (ساري المفعول) أو البطاقة الشخصية السورية (الأصل حصراً) + صورة عنها",
+        "صورة عن البطاقة الشخصية السورية للوكيل",
+        "للبيع أو الإيجار: إبراز وثيقة ملكية (بيان قيد عقاري، بيان مركبة، أو رخصة ملكية)",
+        "قد تُطلب وثائق إضافية في بعض الحالات الخاصة",
+        "لطلب نسخة طبق الأصل من وكالة مبرمة: حضور الموكل أو الوكيل شخصيًا"
+      ],
+      "steps": [
+        "حضور الموكل شخصياً إلى القنصلية",
+        "تقديم الأوراق المطلوبة إلى قسم التصديقات",
+        "دفع الرسم واستلام النسخة الموقعة"
+      ],
+      "note": "تُقبل الوكالات العامة والخاصة سواء المنظمة في سوريا أو الإمارات في حال كانت موثقة أصولاً.",
+      "price": [
+        "رسم الوكالة العامة أو الخاصة: 370 درهم إماراتي"
+      ],
+      "extra": [
+        "يشترط الحضور الشخصي للموكل عند إنشاء وكالة",
+        "يُشترط الحضور الشخصي للموكل أو الوكيل عند طلب صورة طبق الأصل عن وكالة"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "عزل (إلغاء) وكالة – القنصلية السورية في دبي",
+      "category": 1,
+      "documents": [
+        "جواز السفر السوري (ساري المفعول) أو البطاقة الشخصية",
+        "صورة عن البطاقة الشخصية للوكيل + عنوانه ورقم هاتفه في سوريا",
+        "صورة عن الوكالة المراد إلغاؤها"
+      ],
+      "steps": [
+        "حضور الموكل شخصياً إلى القنصلية",
+        "تقديم الأوراق المطلوبة إلى قسم التصديقات",
+        "إبلاغ الوكيل رسميًا في سوريا",
+        "دفع الرسوم واستلام وثيقة العزل"
+      ],
+      "note": "يتطلب حضور الموكل شخصيًا لإتمام عملية الإلغاء.",
+      "price": [
+        "رسم إلغاء الوكالة العامة أو الخاصة: 370 درهم إماراتي"
+      ],
+      "extra": [
+        "يجب توفر عنوان ورقم هاتف الوكيل داخل سوريا للتبليغ الأصولي",
+        "ينصح بإحضار صورة واضحة للوكالة الأصلية لتسريع المعاملة"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "تصديق الوكالات المبرمة خارج القنصلية – القنصلية السورية في دبي",
+      "category": 1,
+      "documents": [
+        "الوكالة الأصلية المبرمة خارج القنصلية",
+        "تصديق من وزارة الخارجية في سوريا أو الإمارات حسب جهة الإصدار",
+        "الترجمة العربية للوكالة إن كانت بلغة أجنبية + تصديقها"
+      ],
+      "steps": [
+        "حضور الموكل أو الوكيل أو وكيل أحدهما القانوني إلى القنصلية",
+        "تقديم الوكالة الأصلية + التصديقات المطلوبة",
+        "دفع الرسم واستلام وثيقة التصديق"
+      ],
+      "note": "الوكالات الأجنبية يجب أن تكون مترجمة للعربية ومصدقة مع الأصل والترجمة.",
+      "price": [
+        "رسم تصديق الوكالة: 185 درهم إماراتي"
+      ],
+      "extra": [
+        "يُقبل فقط تصديق الوكالات المصدقة من وزارة الخارجية",
+        "الحضور الشخصي لأحد الأطراف (أو وكيله القانوني) إلزامي"
+      ]
+    }
+  ],
+  "en": [
+    {
+      "id": 3,
+      "title": "Passport Renewal – Syrian Consulate in Dubai",
+      "category": 1,
+      "documents": [
+        "Old passport",
+        "Copy of the passport",
+        "Two personal photos (4×4 cm)",
+        "Appointment confirmation printout",
+        "Application form (can be filled by hand)"
+      ],
+      "steps": [
+        "Book an appointment via the consulate website",
+        "Create an account and log in",
+        "From 'My Transactions': select 'New Transaction'",
+        "Choose transaction type: 'Book an Appointment at the Embassy'",
+        "Select the Dubai Consulate and pick a suitable date",
+        "After confirmation, download and print the appointment slip",
+        "Go to the consulate with all required documents"
+      ],
+      "note": "It is recommended to fill out the form in advance to ease the process at the consulate.",
+      "price": [
+        "Regular renewal: 1105 AED (Processing time: approx. 25 days)",
+        "Urgent renewal: 2950 AED (Processing time: approx. 4 days)"
+      ],
+      "extra": [
+        "Payment is cash only at the consulate",
+        "If the national number is not on the passport, a copy of ID or Family Record is required",
+        "Bring the exact amount (e.g., 1105 AED) to avoid change issues",
+        "Pickup is done at the consulate directly (delivery is not confirmed)"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Registering a Birth – Syrian Consulate in the UAE",
+      "category": 1,
+      "documents": [
+        "Original birth certificate authenticated by the UAE Ministry of Foreign Affairs + two copies",
+        "Original passports of both parents + photocopies (including residency page)",
+        "Proof of marriage and civil registration (Syrian marriage certificate, family booklet, or family registry extract) + two copies",
+        "Father or legal representative must sign the birth certificate form approved by the consulate"
+      ],
+      "steps": [
+        "Father or legal representative visits the consulate",
+        "Bring all required documents",
+        "Fill out and sign the birth certificate form",
+        "Pay the required fees depending on the case (on time or late registration)"
+      ],
+      "note": "No penalty if birth is registered within 90 days from the date of birth.",
+      "price": [
+        "Birth certificate: AED 95",
+        "Birth certificate authentication: AED 95",
+        "Late registration (3 months to 1 year): AED 185",
+        "Late registration (more than 1 year, under 18): AED 370"
+      ],
+      "extra": []
+    },
+    {
+      "id": 5,
+      "title": "Registering a Death – Syrian Consulate in the UAE",
+      "category": 1,
+      "documents": [
+        "Original passport of the deceased + two copies",
+        "Syrian ID, civil registry extract, family booklet, or any document proving the deceased’s civil status",
+        "Death certificate issued and attested by UAE authorities + two copies",
+        "Medical or forensic report explaining the cause of death",
+        "Death notification form signed by the informant and two witnesses",
+        "If transporting the body to Syria: a health certificate proving the body is free of infectious diseases"
+      ],
+      "steps": [
+        "Submit all required documents to the consulate",
+        "Informant and witnesses sign the death certificate form",
+        "Request a body transport permit if needed",
+        "Pay applicable fees based on the case"
+      ],
+      "note": "No penalty if the death is registered within 3 months of occurrence.",
+      "price": [
+        "Death certificate attestation: AED 95",
+        "Death registration: AED 95",
+        "Body transport permit: Free",
+        "Late registration penalty (after 3 months): AED 185",
+        "Late registration penalty (after 1 year): AED 370"
+      ],
+      "extra": []
+    },
+    {
+      "id": 6,
+      "title": "Marriage Registration – Syrian Consulate in the UAE",
+      "category": 1,
+      "documents": [
+        "Original marriage contract attested by the UAE Foreign Ministry + 2 copies",
+        "Passports or Syrian IDs of both spouses (originals) + 2 copies",
+        "2 copies of Syrian ID cards, family registry, or civil registry extract for each spouse"
+      ],
+      "steps": [
+        "The husband must attend in person and submit the required documents",
+        "Pay the applicable fees",
+        "Request a marriage certificate and attestation of the marriage contract"
+      ],
+      "note": "No penalties if the marriage is registered within 3 months.",
+      "price": [
+        "Marriage contract attestation: AED 95",
+        "Marriage certificate: AED 95",
+        "Late registration (after 3 months): AED 185",
+        "Late registration (after 1 year): AED 370"
+      ],
+      "extra": [
+        "According to Legislative Decree No. 7, Syrians are exempt from late registration penalties for 6 months starting April 14, 2021.",
+        "For Syrian male marrying a foreigner, additional documents are required:",
+        "Marriage-specific civil extract (valid for 3 months) and military service clearance (if under 42)",
+        "Civil extract or birth certificate of the foreign spouse, translated and attested",
+        "Religion certificate, translated and attested",
+        "AIDS blood test, translated and attested (with exemptions in certain cases)",
+        "Translated copy of the passport"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Divorce Registration – Syrian Consulate in the UAE",
+      "category": 1,
+      "documents": [
+        "Original Syrian passports or ID cards of both parties + 2 copies",
+        "Divorce certificate issued by UAE authorities, attested by the UAE Foreign Ministry + 2 copies",
+        "Proof of civil status prior to marriage (e.g. copy of Syrian marriage certificate)"
+      ],
+      "steps": [
+        "The concerned party or their legal representative must attend with an attested power of attorney",
+        "Submit all required documents to the consulate",
+        "Pay the fees and receive the finalized documents"
+      ],
+      "note": "No penalty if divorce is registered within 3 months of issuance.",
+      "price": [
+        "Divorce certificate attestation: AED 95",
+        "Divorce certificate (statement): AED 95",
+        "Late registration after 3 months: AED 95",
+        "Late registration after 1 year: AED 370"
+      ],
+      "extra": []
+    },
+    {
+      "id": 8,
+      "title": "Power of Attorney Attestation – Syrian Consulate in Dubai",
+      "category": 1,
+      "documents": [
+        "Valid Syrian passport or original Syrian ID + a copy",
+        "Copy of the Syrian ID of the agent (attorney-in-fact)",
+        "For real estate or vehicle transactions: proof of ownership (property deed, vehicle registration, or ownership license)",
+        "Additional documents may be requested in special cases",
+        "To obtain a certified copy of a notarized POA: personal presence of either the principal or the agent is required"
+      ],
+      "steps": [
+        "The principal must be physically present at the consulate",
+        "Submit all required documents to the attestation department",
+        "Pay the fee and receive the signed document"
+      ],
+      "note": "Both general and specific powers of attorney are accepted, whether issued in Syria or the UAE, if duly attested.",
+      "price": [
+        "Fee for general or specific POA: AED 370"
+      ],
+      "extra": [
+        "Personal presence of the principal is required for creating a POA",
+        "Personal presence of either party is required to obtain a certified copy"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Power of Attorney Revocation – Syrian Consulate in Dubai",
+      "category": 1,
+      "documents": [
+        "Valid Syrian passport or national ID of the principal",
+        "Copy of the agent’s ID, plus their address and phone number in Syria for official notification",
+        "Copy of the power of attorney to be revoked"
+      ],
+      "steps": [
+        "The principal must be physically present at the consulate",
+        "Submit all required documents to the attestation section",
+        "The agent will be officially notified in Syria",
+        "Pay the fee and receive the revocation document"
+      ],
+      "note": "Personal presence of the principal is required to complete the revocation.",
+      "price": [
+        "Fee for revoking a general or specific POA: AED 370"
+      ],
+      "extra": [
+        "Agent’s full contact details in Syria are required for proper notification",
+        "Bringing a clear copy of the original POA speeds up processing"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Attestation of Power of Attorney Issued Outside the Consulate – Syrian Consulate in Dubai",
+      "category": 1,
+      "documents": [
+        "Original POA issued outside the consulate",
+        "Attestation from the Syrian or UAE Ministry of Foreign Affairs, depending on origin",
+        "Arabic translation of the POA if written in a foreign language, with official attestation"
+      ],
+      "steps": [
+        "Principal, agent, or their legal representative must attend in person",
+        "Submit the original POA and necessary attestations",
+        "Pay the fee and receive the attested document"
+      ],
+      "note": "POAs in foreign languages must be translated to Arabic and attested along with the original.",
+      "price": [
+        "Attestation fee: AED 185"
+      ],
+      "extra": [
+        "Only POAs attested by the Ministry of Foreign Affairs are accepted",
+        "Personal presence of one of the parties (or their legal agent) is mandatory"
+      ]
+    }
+  ]
+}
